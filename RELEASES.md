@@ -249,3 +249,13 @@ Based on:
 - [ruby v1.2.10] .
 ### Releases
 - [Ruby Gems v1.2.10] https://rubygems.org/gems/kombo/versions/1.2.10 - .
+
+## 2026-12-05 00:32:19
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.813.4 (2.969.7) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [ruby v1.2.11] .
+### Releases
+- [Ruby Gems v1.2.11] https://rubygems.org/gems/kombo/versions/1.2.11 - .
