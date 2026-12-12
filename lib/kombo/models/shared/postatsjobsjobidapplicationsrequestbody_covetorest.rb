@@ -12,10 +12,10 @@ module Kombo
         extend T::Sig
         include Crystalline::MetadataFields
 
-        # Additional candidate fields that will be passed to the Coveto candidate creation.
-        field :candidate, Crystalline::Nilable.new(Models::Shared::PostAtsJobsJobIdApplicationsRequestBodyCovetorestCandidate), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('candidate') } }
+        # Fields that we will pass through to Coveto's candidate creation (`POST /bewerber`), for example `mandant`, `status` (a numeric ID from your Coveto `/bewerber-status` endpoint), `aktiv` (`Ja` or `Nein`, Coveto defaults to active) or a custom field like `freitextfeld1`. Any field you set here overrides the value Kombo would otherwise send.
+        field :candidate, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('candidate') } }
 
-        sig { params(candidate: T.nilable(Models::Shared::PostAtsJobsJobIdApplicationsRequestBodyCovetorestCandidate)).void }
+        sig { params(candidate: T.nilable(T::Hash[::Symbol, ::Object])).void }
         def initialize(candidate: nil)
           @candidate = candidate
         end

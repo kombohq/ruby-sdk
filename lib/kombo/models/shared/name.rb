@@ -34,6 +34,7 @@ module Kombo
           ATS_USERS = new('ats_users')
           ATS_JOBS = new('ats_jobs')
           ATS_JOB_POSTINGS = new('ats_job_postings')
+          ATS_CANDIDATE_POOLS = new('ats_candidate_pools')
           ATS_CANDIDATES = new('ats_candidates')
           ATS_APPLICATION_STAGES = new('ats_application_stages')
           ATS_APPLICATIONS = new('ats_applications')

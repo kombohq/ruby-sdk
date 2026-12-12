@@ -149,6 +149,7 @@ s = ::Kombo::Kombo.new(
 * [get_notes](docs/sdks/ats/README.md#get_notes) - Get notes
 * [get_ats_scorecards](docs/sdks/ats/README.md#get_ats_scorecards) - Get scorecards
 * [get_ats_attachments](docs/sdks/ats/README.md#get_ats_attachments) - Get attachments
+* [get_ats_pools](docs/sdks/ats/README.md#get_ats_pools) - Get candidate pools
 * [import_tracked_application](docs/sdks/ats/README.md#import_tracked_application) - Import tracked application
 
 ### [Connect](docs/sdks/connect/README.md)
@@ -171,6 +172,7 @@ s = ::Kombo::Kombo.new(
 * [get_custom_fields](docs/sdks/general/README.md#get_custom_fields) - Get custom fields with current mappings
 * [update_custom_field_mapping](docs/sdks/general/README.md#update_custom_field_mapping) - Put custom field mappings
 * [get_tools](docs/sdks/general/README.md#get_tools) - Get tools
+* [post_portal_create_link](docs/sdks/general/README.md#post_portal_create_link) - Create portal link
 
 ### [Hris](docs/sdks/hris/README.md)
 
@@ -178,6 +180,8 @@ s = ::Kombo::Kombo.new(
 * [get_employee_form](docs/sdks/hris/README.md#get_employee_form) - Get employee form
 * [create_employee_with_form](docs/sdks/hris/README.md#create_employee_with_form) - Create employee with form
 * [add_employee_document](docs/sdks/hris/README.md#add_employee_document) - Add document to employee
+* [get_hris_employees_employee_id_form_rehire](docs/sdks/hris/README.md#get_hris_employees_employee_id_form_rehire) - Get rehire form
+* [post_hris_employees_employee_id_form_rehire](docs/sdks/hris/README.md#post_hris_employees_employee_id_form_rehire) - Rehire employee
 * [get_employee_document_categories](docs/sdks/hris/README.md#get_employee_document_categories) - Get employee document categories
 * [get_groups](docs/sdks/hris/README.md#get_groups) - Get groups
 * [get_employments](docs/sdks/hris/README.md#get_employments) - Get employments
