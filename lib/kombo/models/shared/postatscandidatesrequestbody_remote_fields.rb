@@ -68,11 +68,15 @@ module Kombo
         field :recruitcrm, Crystalline::Nilable.new(Models::Shared::PostAtsCandidatesRequestBodyRecruitcrm), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('recruitcrm') } }
         # Fields specific to iCIMS.
         field :icims, Crystalline::Nilable.new(Models::Shared::PostAtsCandidatesRequestBodyIcims), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('icims') } }
+        # Fields specific to Heyrecruit.
+        field :heyrecruit, Crystalline::Nilable.new(Models::Shared::PostAtsCandidatesRequestBodyHeyrecruit), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('heyrecruit') } }
         # Fields specific to Emply People.
         field :emplypeople, Crystalline::Nilable.new(Models::Shared::PostAtsCandidatesRequestBodyEmplypeople), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('emplypeople') } }
+        # Fields specific to Jobvite.
+        field :jobvite, Crystalline::Nilable.new(Models::Shared::PostAtsCandidatesRequestBodyJobvite), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('jobvite') } }
 
-        sig { params(successfactors: T.nilable(Models::Shared::PostAtsCandidatesRequestBodySuccessfactors), personio: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyPersonio), talentsoft: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyTalentsoft), teamtailor: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyTeamtailor), greenhouse: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyGreenhouse), greenhousev3: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyGreenhousev3), lever: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyLever), workable: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyWorkable), workday: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyWorkday), zohorecruit: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyZohorecruit), bullhorn: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyBullhorn), smartrecruiters: T.nilable(Models::Shared::PostAtsCandidatesRequestBodySmartrecruiters), talentadore: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyTalentadore), guidecom: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyGuidecom), dvinci: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyDvinci), hrworks: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyHrworks), jobylon: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyJobylon), avature: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyAvature), recruitee: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyRecruitee), rexx: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyRexx), umantis: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyUmantis), piloga: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyPiloga), pinpoint: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyPinpoint), covetorest: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyCovetorest), afas: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyAfas), fountain: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyFountain), recruitcrm: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyRecruitcrm), icims: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyIcims), emplypeople: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyEmplypeople)).void }
-        def initialize(successfactors: nil, personio: nil, talentsoft: nil, teamtailor: nil, greenhouse: nil, greenhousev3: nil, lever: nil, workable: nil, workday: nil, zohorecruit: nil, bullhorn: nil, smartrecruiters: nil, talentadore: nil, guidecom: nil, dvinci: nil, hrworks: nil, jobylon: nil, avature: nil, recruitee: nil, rexx: nil, umantis: nil, piloga: nil, pinpoint: nil, covetorest: nil, afas: nil, fountain: nil, recruitcrm: nil, icims: nil, emplypeople: nil)
+        sig { params(successfactors: T.nilable(Models::Shared::PostAtsCandidatesRequestBodySuccessfactors), personio: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyPersonio), talentsoft: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyTalentsoft), teamtailor: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyTeamtailor), greenhouse: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyGreenhouse), greenhousev3: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyGreenhousev3), lever: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyLever), workable: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyWorkable), workday: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyWorkday), zohorecruit: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyZohorecruit), bullhorn: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyBullhorn), smartrecruiters: T.nilable(Models::Shared::PostAtsCandidatesRequestBodySmartrecruiters), talentadore: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyTalentadore), guidecom: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyGuidecom), dvinci: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyDvinci), hrworks: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyHrworks), jobylon: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyJobylon), avature: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyAvature), recruitee: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyRecruitee), rexx: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyRexx), umantis: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyUmantis), piloga: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyPiloga), pinpoint: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyPinpoint), covetorest: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyCovetorest), afas: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyAfas), fountain: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyFountain), recruitcrm: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyRecruitcrm), icims: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyIcims), heyrecruit: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyHeyrecruit), emplypeople: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyEmplypeople), jobvite: T.nilable(Models::Shared::PostAtsCandidatesRequestBodyJobvite)).void }
+        def initialize(successfactors: nil, personio: nil, talentsoft: nil, teamtailor: nil, greenhouse: nil, greenhousev3: nil, lever: nil, workable: nil, workday: nil, zohorecruit: nil, bullhorn: nil, smartrecruiters: nil, talentadore: nil, guidecom: nil, dvinci: nil, hrworks: nil, jobylon: nil, avature: nil, recruitee: nil, rexx: nil, umantis: nil, piloga: nil, pinpoint: nil, covetorest: nil, afas: nil, fountain: nil, recruitcrm: nil, icims: nil, heyrecruit: nil, emplypeople: nil, jobvite: nil)
           @successfactors = successfactors
           @personio = personio
           @talentsoft = talentsoft
@@ -101,7 +105,9 @@ module Kombo
           @fountain = fountain
           @recruitcrm = recruitcrm
           @icims = icims
+          @heyrecruit = heyrecruit
           @emplypeople = emplypeople
+          @jobvite = jobvite
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
@@ -135,7 +141,9 @@ module Kombo
           return false unless @fountain == other.fountain
           return false unless @recruitcrm == other.recruitcrm
           return false unless @icims == other.icims
+          return false unless @heyrecruit == other.heyrecruit
           return false unless @emplypeople == other.emplypeople
+          return false unless @jobvite == other.jobvite
           true
         end
       end

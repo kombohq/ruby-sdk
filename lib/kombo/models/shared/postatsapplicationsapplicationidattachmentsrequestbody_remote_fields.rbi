@@ -10,6 +10,8 @@ end
 class Kombo::Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyRemoteFields
   def oracle(); end
   def oracle=(str_); end
+  def afas(); end
+  def afas=(str_); end
   def greenhouse(); end
   def greenhouse=(str_); end
   def workable(); end
