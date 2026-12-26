@@ -43,6 +43,8 @@ module Kombo
         # A timestamp retrieved from the remote system, describing when the resource was last updated.
         # https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
         field :remote_updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('remote_updated_at'), required: true, 'decoder': ::Kombo::Utils.datetime_from_iso_format(false) } }
+        # A key-value store of fields not covered by the schema. [Read more](/custom-fields)
+        field :custom_fields, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('custom_fields'), required: true } }
         # The date and time the object was deleted in the remote system. Objects are automatically marked as deleted when Kombo can't retrieve them from the remote system anymore. Kombo will also anonymize entries 14 days after they disappear.
         # https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
         field :remote_deleted_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('remote_deleted_at'), required: true, 'decoder': ::Kombo::Utils.datetime_from_iso_format(false) } }
@@ -51,8 +53,8 @@ module Kombo
         # Location of the interview.
         field :location, Crystalline::Nilable.new(Models::Shared::GetAtsInterviewsPositiveResponseLocation), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('location') } }
 
-        sig { params(id: ::String, changed_at: ::DateTime, users: T::Array[Models::Shared::User], remote_id: T.nilable(::String), title: T.nilable(::String), starting_at: T.nilable(::DateTime), ending_at: T.nilable(::DateTime), video_conferencing_url: T.nilable(::String), application_id: T.nilable(::String), stage_id: T.nilable(::String), canceled: T.nilable(T::Boolean), remote_created_at: T.nilable(::DateTime), remote_updated_at: T.nilable(::DateTime), remote_deleted_at: T.nilable(::DateTime), application: T.nilable(Models::Shared::GetAtsInterviewsPositiveResponseApplication), location: T.nilable(Models::Shared::GetAtsInterviewsPositiveResponseLocation)).void }
-        def initialize(id:, changed_at:, users:, remote_id: nil, title: nil, starting_at: nil, ending_at: nil, video_conferencing_url: nil, application_id: nil, stage_id: nil, canceled: nil, remote_created_at: nil, remote_updated_at: nil, remote_deleted_at: nil, application: nil, location: nil)
+        sig { params(id: ::String, changed_at: ::DateTime, users: T::Array[Models::Shared::User], remote_id: T.nilable(::String), title: T.nilable(::String), starting_at: T.nilable(::DateTime), ending_at: T.nilable(::DateTime), video_conferencing_url: T.nilable(::String), application_id: T.nilable(::String), stage_id: T.nilable(::String), canceled: T.nilable(T::Boolean), remote_created_at: T.nilable(::DateTime), remote_updated_at: T.nilable(::DateTime), custom_fields: T.nilable(T::Hash[::Symbol, ::Object]), remote_deleted_at: T.nilable(::DateTime), application: T.nilable(Models::Shared::GetAtsInterviewsPositiveResponseApplication), location: T.nilable(Models::Shared::GetAtsInterviewsPositiveResponseLocation)).void }
+        def initialize(id:, changed_at:, users:, remote_id: nil, title: nil, starting_at: nil, ending_at: nil, video_conferencing_url: nil, application_id: nil, stage_id: nil, canceled: nil, remote_created_at: nil, remote_updated_at: nil, custom_fields: nil, remote_deleted_at: nil, application: nil, location: nil)
           @id = id
           @changed_at = changed_at
           @users = users
@@ -66,6 +68,7 @@ module Kombo
           @canceled = canceled
           @remote_created_at = remote_created_at
           @remote_updated_at = remote_updated_at
+          @custom_fields = custom_fields
           @remote_deleted_at = remote_deleted_at
           @application = application
           @location = location
@@ -87,6 +90,7 @@ module Kombo
           return false unless @canceled == other.canceled
           return false unless @remote_created_at == other.remote_created_at
           return false unless @remote_updated_at == other.remote_updated_at
+          return false unless @custom_fields == other.custom_fields
           return false unless @remote_deleted_at == other.remote_deleted_at
           return false unless @application == other.application
           return false unless @location == other.location
