@@ -32,6 +32,7 @@ value = Name::HRIS_LEGAL_ENTITIES
 | `HRIS_SKILLS`                                | hris_skills                                  |
 | `HRIS_SKILL_RATING_PROVIDERS`                | hris_skill_rating_providers                  |
 | `HRIS_EMPLOYEE_SKILL_PROFICIENCY_RATINGS`    | hris_employee_skill_proficiency_ratings      |
+| `HRIS_PAYROLL_ASSIGNMENTS`                   | hris_payroll_assignments                     |
 | `HRIS_PAY_RUNS`                              | hris_pay_runs                                |
 | `HRIS_PAYSLIPS`                              | hris_payslips                                |
 | `HRIS_SALARY_TYPES`                          | hris_salary_types                            |
@@ -39,6 +40,7 @@ value = Name::HRIS_LEGAL_ENTITIES
 | `ATS_USERS`                                  | ats_users                                    |
 | `ATS_JOBS`                                   | ats_jobs                                     |
 | `ATS_JOB_POSTINGS`                           | ats_job_postings                             |
+| `ATS_CANDIDATE_POOLS`                        | ats_candidate_pools                          |
 | `ATS_CANDIDATES`                             | ats_candidates                               |
 | `ATS_APPLICATION_STAGES`                     | ats_application_stages                       |
 | `ATS_APPLICATIONS`                           | ats_applications                             |

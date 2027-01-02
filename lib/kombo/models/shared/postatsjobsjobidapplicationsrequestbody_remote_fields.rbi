@@ -64,6 +64,10 @@ class Kombo::Models::Shared::PostAtsJobsJobIdApplicationsRequestBodyRemoteFields
   def recruitcrm=(str_); end
   def icims(); end
   def icims=(str_); end
+  def heyrecruit(); end
+  def heyrecruit=(str_); end
   def emplypeople(); end
   def emplypeople=(str_); end
+  def jobvite(); end
+  def jobvite=(str_); end
 end
