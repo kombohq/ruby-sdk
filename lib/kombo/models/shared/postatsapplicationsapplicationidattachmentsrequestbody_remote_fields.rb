@@ -14,14 +14,17 @@ module Kombo
 
         # Oracle specific remote fields for the attachment.
         field :oracle, Crystalline::Nilable.new(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyOracle), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('oracle') } }
+        # Fields specific to AFAS.
+        field :afas, Crystalline::Nilable.new(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyAfas), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('afas') } }
         # Fields specific to Greenhouse.
         field :greenhouse, Crystalline::Nilable.new(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyGreenhouse), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('greenhouse') } }
         # Workable specific remote fields for ATS actions.
         field :workable, Crystalline::Nilable.new(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyWorkable), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('workable') } }
 
-        sig { params(oracle: T.nilable(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyOracle), greenhouse: T.nilable(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyGreenhouse), workable: T.nilable(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyWorkable)).void }
-        def initialize(oracle: nil, greenhouse: nil, workable: nil)
+        sig { params(oracle: T.nilable(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyOracle), afas: T.nilable(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyAfas), greenhouse: T.nilable(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyGreenhouse), workable: T.nilable(Models::Shared::PostAtsApplicationsApplicationIdAttachmentsRequestBodyWorkable)).void }
+        def initialize(oracle: nil, afas: nil, greenhouse: nil, workable: nil)
           @oracle = oracle
+          @afas = afas
           @greenhouse = greenhouse
           @workable = workable
         end
@@ -30,6 +33,7 @@ module Kombo
         def ==(other)
           return false unless other.is_a? self.class
           return false unless @oracle == other.oracle
+          return false unless @afas == other.afas
           return false unless @greenhouse == other.greenhouse
           return false unless @workable == other.workable
           true

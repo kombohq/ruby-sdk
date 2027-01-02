@@ -142,6 +142,7 @@ value = IntegrationTool::WORKDAY
 | `UKGPROWFM`                       | ukgprowfm                         |
 | `ADPDECIDIUM`                     | adpdecidium                       |
 | `ADPLINK`                         | adplink                           |
+| `REXXHUB`                         | rexxhub                           |
 | `PAYFITCUSTOMER`                  | payfitcustomer                    |
 | `PAYFITPARTNER`                   | payfitpartner                     |
 | `PAYFIT`                          | payfit                            |
@@ -154,6 +155,7 @@ value = IntegrationTool::WORKDAY
 | `AZUREAD`                         | azuread                           |
 | `GOOGLEWORKSPACE`                 | googleworkspace                   |
 | `NMBRS`                           | nmbrs                             |
+| `NMBRSREST`                       | nmbrsrest                         |
 | `DEEL`                            | deel                              |
 | `REMOTECOM`                       | remotecom                         |
 | `IRISCASCADE`                     | iriscascade                       |
@@ -164,6 +166,7 @@ value = IntegrationTool::WORKDAY
 | `ORACLEHCM`                       | oraclehcm                         |
 | `OFFICIENT`                       | officient                         |
 | `SESAMEHR`                        | sesamehr                          |
+| `SHAPES`                          | shapes                            |
 | `CHARLIEHR`                       | charliehr                         |
 | `ABACUS`                          | abacus                            |
 | `ZOHOPEOPLE`                      | zohopeople                        |
@@ -217,8 +220,11 @@ value = IntegrationTool::WORKDAY
 | `PEOPLEXD`                        | peoplexd                          |
 | `ZELLIS`                          | zellis                            |
 | `VEDA`                            | veda                              |
+| `SONA`                            | sona                              |
+| `DAYWIZE`                         | daywize                           |
 | `SFTP`                            | sftp                              |
 | `SFTPFETCH`                       | sftpfetch                         |
+| `SFTPEXPORT`                      | sftpexport                        |
 | `THREE_HUNDRED_AND_SIXTYLEARNING` | 360learning                       |
 | `TALENTLMS`                       | talentlms                         |
 | `DOCEBO`                          | docebo                            |

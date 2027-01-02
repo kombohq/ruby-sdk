@@ -12,13 +12,16 @@ module Kombo
         extend T::Sig
         include Crystalline::MetadataFields
 
+        # Fields specific to AFAS.
+        field :afas, Crystalline::Nilable.new(Models::Shared::PostAtsCandidatesCandidateIdAttachmentsRequestBodyAfas), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('afas') } }
         # Fields specific to Greenhouse.
         field :greenhouse, Crystalline::Nilable.new(Models::Shared::PostAtsCandidatesCandidateIdAttachmentsRequestBodyGreenhouse), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('greenhouse') } }
         # Workable specific remote fields for ATS actions.
         field :workable, Crystalline::Nilable.new(Models::Shared::PostAtsCandidatesCandidateIdAttachmentsRequestBodyWorkable), { 'format_json': { 'letter_case': ::Kombo::Utils.field_name('workable') } }
 
-        sig { params(greenhouse: T.nilable(Models::Shared::PostAtsCandidatesCandidateIdAttachmentsRequestBodyGreenhouse), workable: T.nilable(Models::Shared::PostAtsCandidatesCandidateIdAttachmentsRequestBodyWorkable)).void }
-        def initialize(greenhouse: nil, workable: nil)
+        sig { params(afas: T.nilable(Models::Shared::PostAtsCandidatesCandidateIdAttachmentsRequestBodyAfas), greenhouse: T.nilable(Models::Shared::PostAtsCandidatesCandidateIdAttachmentsRequestBodyGreenhouse), workable: T.nilable(Models::Shared::PostAtsCandidatesCandidateIdAttachmentsRequestBodyWorkable)).void }
+        def initialize(afas: nil, greenhouse: nil, workable: nil)
+          @afas = afas
           @greenhouse = greenhouse
           @workable = workable
         end
@@ -26,6 +29,7 @@ module Kombo
         sig { params(other: T.untyped).returns(T::Boolean) }
         def ==(other)
           return false unless other.is_a? self.class
+          return false unless @afas == other.afas
           return false unless @greenhouse == other.greenhouse
           return false unless @workable == other.workable
           true

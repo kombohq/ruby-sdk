@@ -34,6 +34,8 @@ class Kombo::Models::Shared::GetAtsInterviewsPositiveResponseResult
   def remote_created_at=(str_); end
   def remote_updated_at(); end
   def remote_updated_at=(str_); end
+  def custom_fields(); end
+  def custom_fields=(str_); end
   def remote_deleted_at(); end
   def remote_deleted_at=(str_); end
   def application(); end
